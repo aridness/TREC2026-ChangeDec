@@ -1,6 +1,6 @@
 # TREC Change Detection 2026 — Retrieval Client
 
-![unipv logo](unipv-logo)
+<img width="1024" height="401" alt="unipv-logo" src="https://github.com/user-attachments/assets/c9aee48c-aaab-4cba-bee0-962bb790569f" />
 
 > ⚠️ **Repository Notice:** The core codebase for this project is currently hosted in a **private repository** to protect ongoing competition submissions, evaluation integrity, and collaborator privacy. This public repository serves as an open-source documentation hub and architectural blueprint of our system.
 
@@ -314,4 +314,4 @@ you can set these there instead of on the command line.
   token is lost.
 - **Keep three things running during a run:** the Kaggle session/tunnel, the local
   API server, and the client's PowerShell window (which holds `CDET_OLLAMA_URL`).
-<img width="1024" height="401" alt="unipv-logo" src="https://github.com/user-attachments/assets/c9aee48c-aaab-4cba-bee0-962bb790569f" />
+
