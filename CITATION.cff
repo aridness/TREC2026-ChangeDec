@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you reference this repository or preliminary system notes, cite the TREC 2026 proceedings paper (update with final publication metadata upon release)."
+type: conference-paper
+title: "Arando at TREC 2026: Sparse Retrieval for Sparse Relevance in Continuous News Streams"
+authors:
+  - family-names: Mairani
+    given-names: Ariele
+    affiliation: "University of Pavia; University of Milan; University of Milano-Bicocca"
+  - family-names: Armas
+    given-names: Brando Jhaksael
+    affiliation: "University of Pavia; University of Milan; University of Milano-Bicocca"
+year: 2026
+notes: "Pre-proceedings / draft status; update volume, pages, and DOI after the February 2027 TREC 2026 proceedings release."
